@@ -26,15 +26,7 @@ Antes do estágio, atuei como Product Owner e Scrum Master em projetos acadêmic
 ## Portfólio
 
 <div align="center">
-  <a href="https://lucascabra7.github.io/LucasCabral.github.io/">
-    <img src="https://lucascabra7.github.io/LucasCabral.github.io/assets/preview/desktop.webp" width="68%" alt="Portfólio no computador"/>
-  </a>
-  &nbsp;
-  <a href="https://lucascabra7.github.io/LucasCabral.github.io/">
-    <img src="https://lucascabra7.github.io/LucasCabral.github.io/assets/preview/mobile.webp" width="22%" alt="Portfólio no celular"/>
-  </a>
-  <br>
-  <sub>Site com cena 3D interativa feita com Three.js · <a href="https://lucascabra7.github.io/LucasCabral.github.io/">lucascabra7.github.io/LucasCabral.github.io</a></sub>
+  <sub>Portifólio Digital <a href="https://lucascabra7.github.io/LucasCabral.github.io/">lucascabra7.github.io/LucasCabral.github.io</a></sub>
 </div>
 
 ## Tecnologias
