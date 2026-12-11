@@ -23,12 +23,6 @@ Antes do estágio, atuei como Product Owner e Scrum Master em projetos acadêmic
 - 🤖 Concluí os cursos *Claude Code 101* e *Building with the Claude API* da Anthropic Academy
 - 📫 Fale comigo: **lucassilvacabral7@gmail.com**
 
-## Portfólio
-
-<div align="center">
-  <sub>Portifólio Digital <a href="https://lucascabra7.github.io/LucasCabral.github.io/">lucascabra7.github.io/LucasCabral.github.io</a></sub>
-</div>
-
 ## Tecnologias
 
 **Back-end**<br>
